@@ -1,1 +1,0 @@
-Diseño y desarrollo de los elementos que interactuan con el cliente
